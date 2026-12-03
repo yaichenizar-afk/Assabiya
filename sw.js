@@ -1,5 +1,5 @@
 // Réseau d'abord (toujours la dernière version en ligne), copie locale si hors connexion.
-const CACHE = "assabiya-1796329712";
+const CACHE = "assabiya-1796330596";
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => e.waitUntil(self.clients.claim()));
 self.addEventListener("fetch", (e) => {
